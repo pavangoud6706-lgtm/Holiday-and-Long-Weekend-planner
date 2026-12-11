@@ -1,0 +1,2 @@
+streamlit>=1.37,<2.0
+holidays>=0.60
